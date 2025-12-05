@@ -1,6 +1,7 @@
 #pragma once
 
 #include "grammar.hpp"
+
 #include <vector>
 #include <unordered_set>
 #include <unordered_map>

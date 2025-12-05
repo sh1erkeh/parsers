@@ -126,3 +126,10 @@ public:
 
     void ToChomskyNormalForm();
 };
+
+class AbstractContextFreeParser {
+public:
+    virtual void Fit(const ContextFreeGrammar& grammar) = 0;
+    virtual bool Predict(const std::string& word) = 0;
+    virtual ~AbstractContextFreeParser() = default;
+};
