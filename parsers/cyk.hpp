@@ -7,11 +7,11 @@
 #include <unordered_map>
 #include <unordered_set>
 
-class CYK {
+class CYK : public AbstractContextFreeParser {
     ContextFreeGrammar grammar_;
     std::vector<std::tuple<NonTerminal, NonTerminal, NonTerminal>> binary_rules_;
 
 public:
-    void Fit(const ContextFreeGrammar& grammar);
-    bool Predict(const std::string& word);
+    void Fit(const ContextFreeGrammar& grammar) override;
+    bool Predict(const std::string& word) override;
 };
