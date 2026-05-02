@@ -1,5 +1,5 @@
 #include "grammar.hpp"
-#include "cyk.hpp"
+#include "earley.hpp"
 
 #include <iostream>
 #include <vector>
@@ -61,8 +61,8 @@ int main() {
     ContextFreeGrammar cfg(std::move(nt_chars), std::move(t_chars),
                            std::move(rules), std::move(start_symbol));
 
-    CYK cyk;
-    cyk.Fit(cfg);
+    Earley earley;
+    earley.Fit(cfg);
 
     int m;
     std::cin >> m;
@@ -70,7 +70,7 @@ int main() {
     for (int i = 0; i < m; ++i) {
         std::string word;
         std::cin >> word;
-        std::cout << (cyk.Predict(word) ? "Yes" : "No") << '\n';
+        std::cout << (earley.Predict(word) ? "Yes" : "No") << '\n';
     }
 
     return 0;

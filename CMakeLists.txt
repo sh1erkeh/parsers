@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(cyk_parser)
+project(earley_parser)
 
 set(CMAKE_CXX_STANDARD 20)
 
@@ -16,8 +16,8 @@ add_link_options(
     -fsanitize=address,leak
 )
 
-add_executable(CYK_PROJ
+add_executable(EARLEY_PROJ
     parsers/main.cpp
     parsers/grammar.cpp
-    parsers/cyk.cpp
+    parsers/earley.cpp
 )
