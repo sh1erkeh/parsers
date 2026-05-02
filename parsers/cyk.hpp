@@ -3,9 +3,6 @@
 #include "grammar.hpp"
 
 #include <vector>
-#include <string>
-#include <unordered_map>
-#include <unordered_set>
 
 class CYK : public AbstractContextFreeParser {
     ContextFreeGrammar grammar_;
